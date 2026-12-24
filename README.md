@@ -1,3 +1,4 @@
+
 # Hi, I'm Emiliano Vega Gomez
 
 ### Mechatronics Engineering Technology | Robotics & Automation | Mechanical Design
@@ -6,75 +7,76 @@
 
 I am a Mechatronics Engineering Technology student at Rochester Institute of Technology (RIT), graduating in May 2028.
 
-My interests include robotics, electromechanical systems, industrial automation, mechanical design, and hardware development. I enjoy combining mechanical, electrical, and programming skills to develop practical engineering solutions.
+My experience includes robotic programming, industrial automation, mechanical design, electromechanical systems, prototyping, and engineering documentation.
 
 - Former R&D Lab Engineering Co-op at PPC Broadband (Belden)
-- Interested in robotics, automation, and intelligent systems
-- Currently seeking 2027 engineering co-op and internship opportunities
+- Interested in robotic manipulation, humanoid robotics, autonomous systems, and hardware development
+- Currently seeking 2027 robotics and mechatronics co-op and internship opportunities
 - Bilingual in English and Spanish
+
+## Featured Engineering Projects
+
+| Project | Technologies |
+| --- | --- |
+| [Automated Robotic Palletizing System](https://github.com/emilianovegagomez/robotic-material-handling) | ABB RobotStudio, RAPID, Robotic Material Handling |
+| [Automated Robotic Conveyor Transfer](https://github.com/emilianovegagomez/robotic-conveyor-transfer) | RobotStudio, Smart Components, Sensors, Digital I/O |
+| [Automated Car Wash PLC System](https://github.com/emilianovegagomez/automated-car-wash-plc-system) | Studio 5000, Ladder Logic, FIFO, Sequential Control |
+| [Air Engine Mechanical Design](https://github.com/emilianovegagomez/air-engine-mechanical-design) | SolidWorks, GD&T, Engineering Drawings, Tolerance Analysis |
 
 ## Technical Skills
 
 ### Robotics & Automation
+
 - ABB RobotStudio
 - ABB RAPID Programming
-- PLC Programming
 - Allen-Bradley Studio 5000
-- Industrial Automation
+- PLC Ladder Logic Programming
+- Industrial Robot Simulation
+- Robotic Material Handling
+- Smart Components and Digital I/O
+- Sequential Process Control
 - Sensors and Actuators
+- FIFO Queue Management
 
 ### Mechanical Design & Manufacturing
+
 - SolidWorks
 - Autodesk Inventor
-- Fusion 360
+- Autodesk Fusion 360
+- Parametric Modeling and Assembly Design
 - Geometric Dimensioning and Tolerancing (GD&T)
-- Engineering Drawings
+- Engineering Drawings and Documentation
+- Dimensional Tolerance Analysis
+- Mechanical Fixture Design
 - Rapid Prototyping and 3D Printing
 - CNC and Manual Machining
-- Fixture Design
 
 ### Programming & Engineering Software
+
 - Python
 - C++
 - MATLAB
 - NI LabVIEW
 - Multisim
-
-## Featured Engineering Projects
-
-| Project | Technologies |
-|---|---|
-| Automated Robotic Material Handling & Stacking | ABB RobotStudio, RAPID |
-| Automated Robotic Conveyor System | RobotStudio, Smart Components, Sensors |
-| PLC Car Wash Automation | Studio 5000, Ladder Logic |
-| Industrial Conveyor Control System | PLC Programming, Automation |
-| R&D Mechanical Fixture Development | SolidWorks, GD&T, Prototyping |
-| Air Engine CAD & Engineering Documentation | CAD, GD&T, Engineering Drawings |
+- Microsoft Excel
 
 ## Professional Experience
 
-### PPC Broadband - Belden
-**R&D Lab Engineering Co-op | January - August 2026**
+### PPC Broadband (Belden)
 
-- Designed and improved mechanical fixtures and testing equipment.
-- Developed 3D CAD models, assemblies, and engineering drawings.
-- Supported prototyping, mechanical testing, and fixture development.
-- Created technical documentation and material management systems.
+**R&D Lab Engineering Co-op | January – August 2026**
+
+- Redesigned and rebuilt two mechanical test fixtures.
+- Developed 3D CAD models, assemblies, and engineering drawings using SolidWorks.
+- Designed modular mounting components and custom laboratory test fixtures.
+- Redesigned a connector rack panel, increasing capacity from 16 to 30 MPO ports.
+- Supported prototyping, equipment integration, and mechanical testing.
+- Developed technical documentation and material management spreadsheets.
 
 ## Certifications
 
 - Certified SOLIDWORKS Associate (CSWA)
 - Autodesk Inventor Certification
-
-## Engineering Interests
-
-- Robotics and Robotic Manipulation
-- Humanoid Robotics
-- Mechatronic Systems
-- Industrial Automation and Controls
-- Hardware Development
-- Autonomous Systems
-- Mechanical Design and Prototyping
 
 ## Connect with Me
 
